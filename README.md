@@ -77,4 +77,6 @@ This project demonstrates practical skills in SQL, data analysis, DAX, and Power
 ![Sales Overview](Sales_Overview.png)
 
 ### Product Profitability
-![Product Profitability](Product_Profitability.png)
+![Product Profitability](Product_Profitability.png))
+
+
